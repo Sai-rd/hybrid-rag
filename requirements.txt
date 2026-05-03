@@ -1,0 +1,20 @@
+# Groq SDK — fast LLM inference (routing, entity extraction, answering)
+groq>=0.9.0
+
+# Vector database — stores and queries document embeddings
+chromadb>=0.5.0
+
+# Local embedding model — no API key needed, runs on CPU
+sentence-transformers>=3.0.0
+
+# Knowledge graph — stores entities and relationships in memory
+networkx>=3.0
+
+# Load .env files into environment variables
+python-dotenv>=1.0.0
+
+# PDF document support (optional — only needed if you add PDFs)
+PyPDF2>=3.0.0
+
+# Numerical arrays — used internally by sentence-transformers
+numpy>=1.24.0
